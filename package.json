@@ -1,0 +1,1 @@
+{"name":"sample","private":true,"type":"module","scripts":{"check":"tsc --noEmit && vitest run --reporter=default --reporter=junit --outputFile.junit=test-results/junit.xml"},"devDependencies":{"typescript":"^7.1.2","vitest":"^4.1.12"}}

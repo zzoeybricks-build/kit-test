@@ -4,5 +4,5 @@
 
 | 갈래 이름 | 이슈 번호 | 이름 | 바꿀 파일 | 읽을 것 | 레퍼런스 | 끝 | 상태 |
 |---|---|---|---|---|---|---|---|
-| add-three | | 셋을 더한다 | `src/three.ts` | `src/add.ts` | 없음 | 셋을 더할 수 있다 | |
+| add-three | #10 | 셋을 더한다 | `src/three.ts` | `src/add.ts` | 없음 | 셋을 더할 수 있다 | |
 | add-flaky | | 흔들리는 일 | `src/flaky.ts` | `src/add.ts` | 없음 | 흔들린다 | |

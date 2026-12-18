@@ -20,3 +20,4 @@ jobs:
       - uses: actions/upload-artifact@v6
         if: always()
         with: { name: "results-.", path: "./test-results", if-no-files-found: ignore }
+  nope: [
